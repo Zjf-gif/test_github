@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+    <class>RegisterDialog</class>
+    <widget class="QDialog" name="RegisterDialog">
+        <property name="objectName">
+            <string>RegisterDialog</string>
+        </property>
+        <property name="geometry">
+            <rect>
+                <x>0</x>
+                <y>0</y>
+                <width>407</width>
+                <height>323</height>
+            </rect>
+        </property>
+        <property name="windowTitle">
+            <string>RegisterDialog</string>
+        </property>
+        <widget class="QLabel" name="titleLabel">
+            <property name="objectName">
+                <string>titleLabel</string>
+            </property>
+            <property name="geometry">
+                <rect>
+                    <x>36</x>
+                    <y>28</y>
+                    <width>348</width>
+                    <height>32</height>
+                </rect>
+            </property>
+            <property name="alignment">
+                <set>Qt::AlignCenter</set>
+            </property>
+            <property name="text">
+                <string>注册新账号</string>
+            </property>
+        </widget>
+        <widget class="QLabel" name="subTitleLabel">
+            <property name="objectName">
+                <string>subTitleLabel</string>
+            </property>
+            <property name="geometry">
+                <rect>
+                    <x>36</x>
+                    <y>62</y>
+                    <width>348</width>
+                    <height>24</height>
+                </rect>
+            </property>
+            <property name="alignment">
+                <set>Qt::AlignCenter</set>
+            </property>
+            <property name="text">
+                <string>请输入要注册的账号与密码</string>
+            </property>
+        </widget>
+        <widget class="QLabel" name="userNameLabel">
+            <property name="objectName">
+                <string>userNameLabel</string>
+            </property>
+            <property name="geometry">
+                <rect>
+                    <x>36</x>
+                    <y>110</y>
+                    <width>70</width>
+                    <height>32</height>
+                </rect>
+            </property>
+            <property name="text">
+                <string>用户名</string>
+            </property>
+        </widget>
+        <widget class="QLineEdit" name="userNameEdit">
+            <property name="objectName">
+                <string>userNameEdit</string>
+            </property>
+            <property name="geometry">
+                <rect>
+                    <x>116</x>
+                    <y>110</y>
+                    <width>268</width>
+                    <height>32</height>
+                </rect>
+            </property>
+            <property name="placeholderText">
+                <string>请输入用户名（3-20 位）</string>
+            </property>
+        </widget>
+        <widget class="QLabel" name="passwordLabel">
+            <property name="objectName">
+                <string>passwordLabel</string>
+            </property>
+            <property name="geometry">
+                <rect>
+                    <x>36</x>
+                    <y>156</y>
+                    <width>70</width>
+                    <height>32</height>
+                </rect>
+            </property>
+            <property name="text">
+                <string>密码</string>
+            </property>
+        </widget>
+        <widget class="QLineEdit" name="passwordEdit">
+            <property name="objectName">
+                <string>passwordEdit</string>
+            </property>
+            <property name="geometry">
+                <rect>
+                    <x>116</x>
+                    <y>156</y>
+                    <width>268</width>
+                    <height>32</height>
+                </rect>
+            </property>
+            <property name="echoMode">
+                <enum>QLineEdit::Password</enum>
+            </property>
+            <property name="placeholderText">
+                <string>请输入密码（至少 6 位）</string>
+            </property>
+        </widget>
+        <widget class="QLabel" name="confirmLabel">
+            <property name="objectName">
+                <string>confirmLabel</string>
+            </property>
+            <property name="geometry">
+                <rect>
+                    <x>36</x>
+                    <y>202</y>
+                    <width>70</width>
+                    <height>32</height>
+                </rect>
+            </property>
+            <property name="text">
+                <string>确认密码</string>
+            </property>
+        </widget>
+        <widget class="QLineEdit" name="confirmEdit">
+            <property name="objectName">
+                <string>confirmEdit</string>
+            </property>
+            <property name="geometry">
+                <rect>
+                    <x>116</x>
+                    <y>202</y>
+                    <width>268</width>
+                    <height>32</height>
+                </rect>
+            </property>
+            <property name="echoMode">
+                <enum>QLineEdit::Password</enum>
+            </property>
+            <property name="placeholderText">
+                <string>请再次输入密码</string>
+            </property>
+        </widget>
+        <widget class="QPushButton" name="registerButton">
+            <property name="objectName">
+                <string>registerButton</string>
+            </property>
+            <property name="geometry">
+                <rect>
+                    <x>116</x>
+                    <y>262</y>
+                    <width>128</width>
+                    <height>38</height>
+                </rect>
+            </property>
+            <property name="text">
+                <string>注册</string>
+            </property>
+        </widget>
+        <widget class="QPushButton" name="cancelButton">
+            <property name="objectName">
+                <string>cancelButton</string>
+            </property>
+            <property name="geometry">
+                <rect>
+                    <x>256</x>
+                    <y>262</y>
+                    <width>128</width>
+                    <height>38</height>
+                </rect>
+            </property>
+            <property name="text">
+                <string>取消</string>
+            </property>
+        </widget>
+    </widget>
+    <resources/>
+    <connections/>
+</ui>
